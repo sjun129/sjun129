@@ -31,6 +31,16 @@ AI 에이전트를 실전 도메인에 적용하는 데 집중하고 있습니�
 
 <br>
 
+## Activities
+
+- **디스이즈 회장** (2026.11 ~ 현재)
+
+<br>
+
+---
+
+<br>
+
 ## Projects
 ### [Be Celeb](https://github.com/sjun129/Be-Celeb) (2026.05)
 > AI 기반 콘텐츠 추천 및 트렌드 분석 플랫폼
